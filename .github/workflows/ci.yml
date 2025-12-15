@@ -36,7 +36,7 @@ jobs:
             return "✅ Test Case 1 - Composite Action - Success Path with Defaults.";
 
       - name: Upload Embedded JavaScript
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         if: always()
         with:
           name: embedded-js
